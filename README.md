@@ -1,3 +1,5 @@
+
+
 # passwdgen
 
 A pretty simple tool for password generation, written in Rust.
@@ -27,3 +29,6 @@ Prerequisites: [Rust toolchain](https://rustup.rs/).
 
 ## Contributing:
 Contributions are welcome - both issues and pull requests!
+
+## License
+This project is licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later).
